@@ -1,0 +1,73 @@
+.badge {
+    margin-left: -16px;
+    margin-top: 6px;
+}
+.Button {
+    margin: 2px;
+    padding: 7px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.FcLike{
+    margin-top: 5px;
+}
+.cart-btn,
+.favorite-btn {
+  background-color: #eee;
+  border: none;
+  padding: 10px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  font-size: 18px;
+  margin-left: 10px;
+}
+
+/* ✅ لما المنتج يكون مضاف للسلة */
+.cart-btn.active {
+  background-color: green;
+  color: white;
+}
+
+/* ✅ لما المنتج يكون مضاف للمفضلة */
+.favorite-btn.active {
+  background-color: red;
+  color: white;
+}
+/* الوضع الليلي */
+body.dark .navbar {
+  background-color: #1e1e1e !important;
+  color: white;
+  border-bottom: 1px solid #333;
+}
+
+/* الوضع العادي */
+body.light .navbar {
+  background-color: #ffffff !important;
+  color: black;
+  border-bottom: 1px solid #ccc;
+}
+/* كارت في الوضع الداكن */
+body.dark .card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+/* النص داخل الكارت في الوضع الداكن */
+body.dark .card .card-title,
+body.dark .card .card-text {
+  color: white;
+}
+
+/* كارت في الوضع الفاتح */
+body.light .card {
+  background-color: white;
+  color: black;
+}
+
+/* النص داخل الكارت في الوضع الفاتح */
+body.light .card .card-title,
+body.light .card .card-text {
+  color: black;
+}

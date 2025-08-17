@@ -1,0 +1,109 @@
+/* src/pages/ShowDetails.css */
+.show-details-container {
+        margin-top: 10%;
+}
+
+.show-details-image {
+    max-height: 400px;
+    object-fit: contain;
+    width: 100%;
+}
+
+.show-details-title {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.show-details-price {
+    color: green;
+    font-size: 1.5rem;
+    margin: 10px 0;
+}
+
+.show-details-buttons .btn {
+    margin-right: 10px;
+}
+
+@media (max-width: 768px) {
+    .show-details-image {
+        max-height: 250px;
+    }
+}
+body.dark .text-muted {
+  color: #ccc !important;
+}
+
+body.light .text-muted {
+  color: #6c757d !important; /* اللون العادي لـ Bootstrap */
+}
+
+.show-details-image {
+    max-height: 400px;
+    object-fit: contain;
+    width: 100%;
+    border-radius: 10px;
+    transition: transform 0.3s ease-in-out;
+}
+
+.show-details-image:hover {
+    transform: scale(1.03);
+}
+
+
+.video-wrapper {
+  position: relative;
+  display: inline-block;
+  width: 100%;
+  max-width: 400px; /* حجم الفيديو الطبيعي */
+}
+
+.show-details-video {
+  width: 100%;
+  height: auto;
+}
+
+/* زر شوت اسكرين */
+.camera-icon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 30px;
+  opacity: 0.3;
+  cursor: pointer;
+  transition: opacity 0.3s, transform 0.3s;
+}
+
+.video-wrapper:hover .camera-icon {
+  opacity: 1;
+  transform: scale(1.2);
+}
+
+/* overlay الصورة الملتقطة */
+.captured-image-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.captured-image-overlay img {
+  max-width: 90%;
+  max-height: 90%;
+  border: 2px solid #fff;
+  border-radius: 5px;
+}
+
+.overlay-buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+
+

@@ -1,0 +1,71 @@
+/* تنسيق عام للعناوين */
+.RegisterForm,
+.LoginForm {
+  text-align: center;
+  color: #2c3e50;
+  font-weight: bold;
+}
+
+/* تنسيق الفورم نفسه */
+form {
+  background-color: #f9f9f9;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 0 12px rgba(0, 0, 0, 0.1);
+  direction: ltr;
+  text-align: left;
+}
+
+/* تنسيق الليبل */
+form .form-label {
+  font-weight: 500;
+  color: #333;
+}
+
+/* تنسيق الحقول */
+form .form-control {
+  border-radius: 10px;
+  border: 1px solid #ced4da;
+  transition: border-color 0.3s ease;
+}
+
+form .form-control:focus {
+  border-color: #007bff;
+  box-shadow: none;
+}
+
+/* تنسيق زرار الباسورد */
+form .input-group .btn {
+  border-radius: 10px;
+  padding: 6px 10px;
+}
+
+/* تنسيق زر التسجيل */
+form button[type="submit"] {
+  background-color: #007bff;
+  border: none;
+  padding: 10px 15px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+form button[type="submit"]:hover {
+  background-color: #0056b3;
+}
+
+/* تنسيق صورة المعاينة */
+.img {
+  /*border: 2px solid #007bff;
+  */padding: 5px;
+  max-width: 150px;
+  border-radius:50% ;
+  /*border-radius: 50%;
+  *//*max-width: 150px;
+  */
+  -webkit-border-radius:50% ;
+  -moz-border-radius:50% ;
+  -ms-border-radius:50% ;
+  -o-border-radius:50% ;
+}
